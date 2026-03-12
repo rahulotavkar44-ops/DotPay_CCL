@@ -1,0 +1,25 @@
+# --- Security & Environment ---
+# Prevents your AWS keys from being leaked to GitHub
+.env
+.env.local
+.env.*.local
+
+# --- Dependencies ---
+# These are managed by package.json; Vercel installs them during build
+node_modules/
+dist/
+
+# --- Deployment / Build Files ---
+# Temporary configuration folders
+.vercel/
+.next/
+out/
+build/
+
+# --- System & Editor Junk ---
+# Files created by Windows or your code editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

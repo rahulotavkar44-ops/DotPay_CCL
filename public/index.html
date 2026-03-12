@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DotPay | Enterprise Payment Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root { --accent-green: #2ecc71; --bg-dark: #0a0a0c; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg-dark); color: #ffffff; scroll-behavior: smooth; }
+        
+        .glass-nav { background: rgba(10, 10, 12, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+        
+        .hero-glow {
+            position: absolute; top: -20%; left: 50%; transform: translateX(-50%);
+            width: 100%; height: 80%;
+            background: radial-gradient(circle at 50% 0%, rgba(46, 204, 113, 0.12) 0%, rgba(10, 10, 12, 0) 70%);
+            pointer-events: none; z-index: 0;
+        }
+
+        .feature-card {
+            background: #111114; border: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .feature-card:hover {
+            border-color: var(--accent-green);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(46, 204, 113, 0.05);
+        }
+
+        .logo-dot {
+            height: 14px; width: 14px; background-color: var(--accent-green);
+            border-radius: 50%; box-shadow: 0 0 15px rgba(46, 204, 113, 0.7);
+        }
+
+        .btn-glow:hover { box-shadow: 0 0 25px rgba(46, 204, 113, 0.4); transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+    <header class="fixed top-0 w-full glass-nav z-50">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <h1 class="flex items-center gap-3 text-2xl font-extrabold tracking-tighter">
+                <span class="logo-dot"></span> DotPay
+            </h1>
+            <nav class="hidden md:flex space-x-12 text-sm font-semibold text-gray-400">
+                <a href="#" class="hover:text-[#2ecc71] transition">Solutions</a>
+                <a href="#" class="hover:text-[#2ecc71] transition">Developers</a>
+                <a href="#" class="hover:text-[#2ecc71] transition">Network</a>
+                <a href="#" class="hover:text-[#2ecc71] transition">Pricing</a>
+            </nav>
+            <div class="flex items-center gap-8">
+                <a href="auth.html" class="text-sm font-bold text-gray-400 hover:text-white transition">Login</a>
+                <a href="auth.html" class="bg-[#2ecc71] text-black px-6 py-3 rounded-xl font-black text-sm btn-glow transition duration-300">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative pt-52 pb-40 overflow-hidden">
+        <div class="hero-glow"></div>
+        <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-20 items-center relative z-10">
+            <div>
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2ecc711a] border border-[#2ecc7133] text-[#2ecc71] text-xs font-black uppercase tracking-widest mb-8">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i> Military-Grade Encryption
+                </div>
+                <h1 class="text-7xl font-black leading-[1.05] tracking-tighter mb-8">
+                    Finance logic <br/> <span class="text-[#2ecc71]">reinvented.</span>
+                </h1>
+                <p class="text-gray-400 text-xl leading-relaxed max-w-lg mb-12">
+                    A unified payment engine built for high-scale internet commerce. Accept global payments with 99.99% uptime.
+                </p>
+                <div class="flex flex-wrap gap-5">
+                    <a href="auth.html" class="bg-[#2ecc71] text-black px-10 py-5 rounded-2xl font-black btn-glow transition text-lg">
+                        Start Building
+                    </a>
+                    <button class="bg-[#141417] border border-[#2a2a2e] px-10 py-5 rounded-2xl font-black hover:bg-[#1f1f23] transition flex items-center gap-3 text-lg">
+                        <i data-lucide="play" class="w-5 h-5 fill-current"></i> SDK Demo
+                    </button>
+                </div>
+            </div>
+            <div class="relative lg:block hidden">
+                <div class="absolute -inset-10 bg-[#2ecc7110] blur-[120px] rounded-full"></div>
+                <div class="relative border border-white/5 rounded-3xl overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.8)]">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1200" 
+                         alt="Fintech Interface" class="w-full grayscale-[0.2] hover:grayscale-0 transition duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-40 bg-[#08080a]">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="max-w-2xl mb-24">
+                <h2 class="text-4xl font-black mb-6 tracking-tight">Scale without limits.</h2>
+                <p class="text-gray-500 text-xl">The infrastructure that powers the next generation of digital platforms.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="feature-card p-10 rounded-[32px]">
+                    <div class="w-14 h-14 bg-[#2ecc711a] rounded-2xl flex items-center justify-center text-[#2ecc71] mb-8">
+                        <i data-lucide="globe" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-black text-2xl mb-4">Global Payments</h3>
+                    <p class="text-gray-500 leading-relaxed text-lg">Accept payments worldwide with localized checkout experiences</p>
+                </div>
+                <div class="feature-card p-10 rounded-[32px]">
+                    <div class="w-14 h-14 bg-[#2ecc711a] rounded-2xl flex items-center justify-center text-[#2ecc71] mb-8">
+                        <i data-lucide="zap" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-black text-2xl mb-4">Flash Settlements</h3>
+                    <p class="text-gray-500 leading-relaxed text-lg">Access your liquid capital instantly. Our automated reconciliation engine eliminates traditional waiting periods.</p>
+                </div>
+                <div class="feature-card p-10 rounded-[32px]">
+                    <div class="w-14 h-14 bg-[#2ecc711a] rounded-2xl flex items-center justify-center text-[#2ecc71] mb-8">
+                        <i data-lucide="bar-chart-3" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="font-black text-2xl mb-4">Real-time Insights</h3>
+                    <p class="text-gray-500 leading-relaxed text-lg">Advanced analytics dashboard built to track conversion, revenue, and customer behavior.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="py-40 border-y border-white/5 relative overflow-hidden bg-[#0a0a0c]">
+        <div class="absolute inset-0 opacity-[0.03] pointer-events-none" 
+             style="background-image: radial-gradient(#2ecc71 1px, transparent 1px); background-size: 40px 40px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#2ecc7133] bg-[#2ecc710a] text-[#2ecc71] text-xs font-black uppercase tracking-widest mb-8">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#2ecc71] opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-[#2ecc71]"></span>
+                        </span>
+                        Live System Status
+                    </div>
+                    <h2 class="text-5xl font-black leading-tight tracking-tighter mb-8">
+                        Global reliability. <br/>
+                        <span class="text-gray-500">Local performance.</span>
+                    </h2>
+                    <p class="text-gray-400 text-xl leading-relaxed mb-12 max-w-lg">
+                        Our distributed network ensures your payments are processed through the fastest available nodes, maintaining 99.99% uptime even during peak global traffic.
+                    </p>
+                    <div class="flex gap-10">
+                        <div>
+                            <p class="text-3xl font-black text-[#2ecc71] mb-1">135+</p>
+                            <p class="text-gray-500 text-sm font-bold uppercase tracking-widest">Currencies</p>
+                        </div>
+                        <div class="border-l border-white/10 pl-10">
+                            <p class="text-3xl font-black text-[#2ecc71] mb-1">20ms</p>
+                            <p class="text-gray-500 text-sm font-bold uppercase tracking-widest">Avg. Latency</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-[#111114] border border-white/5 p-8 rounded-[32px] space-y-4">
+                        <div class="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-gray-400">
+                            <i data-lucide="server" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-sm font-bold text-gray-400 uppercase tracking-widest">API Uptime</p>
+                        <p class="text-2xl font-black text-white">99.998%</p>
+                    </div>
+                    <div class="bg-[#111114] border border-white/5 p-8 rounded-[32px] mt-8 space-y-4">
+                        <div class="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-gray-400">
+                            <i data-lucide="shield-alert" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-sm font-bold text-gray-400 uppercase tracking-widest">Fraud Block</p>
+                        <p class="text-2xl font-black text-white">0.01%</p>
+                    </div>
+                    <div class="bg-[#111114] border border-white/5 p-8 rounded-[32px] space-y-4">
+                        <div class="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-gray-400">
+                            <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-sm font-bold text-gray-400 uppercase tracking-widest">Settlement</p>
+                        <p class="text-2xl font-black text-white">Instant</p>
+                    </div>
+                    <div class="bg-[#111114] border border-white/5 p-8 rounded-[32px] mt-8 space-y-4">
+                        <div class="w-10 h-10 bg-white/5 rounded-xl flex items-center justify-center text-gray-400">
+                            <i data-lucide="cpu" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-sm font-bold text-gray-400 uppercase tracking-widest">Auth Rate</p>
+                        <p class="text-2xl font-black text-white">+4.2%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-40 pb-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-4 gap-20">
+            <div class="col-span-2">
+                <h1 class="flex items-center gap-3 text-3xl font-black tracking-tighter mb-8">
+                    <span class="logo-dot"></span> DotPay
+                </h1>
+                <p class="text-gray-500 max-w-sm text-lg leading-relaxed mb-8">
+                    The world's most developer-friendly financial infrastructure. Built by engineers, for the next generation of commerce.
+                </p>
+                <div class="flex gap-4 text-gray-500">
+                    <i data-lucide="twitter" class="w-5 h-5 cursor-pointer hover:text-[#2ecc71] transition"></i>
+                    <i data-lucide="github" class="w-5 h-5 cursor-pointer hover:text-[#2ecc71] transition"></i>
+                    <i data-lucide="linkedin" class="w-5 h-5 cursor-pointer hover:text-[#2ecc71] transition"></i>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-black mb-8 text-sm uppercase tracking-widest text-gray-300">Solutions</h4>
+                <ul class="space-y-5 text-gray-500 font-semibold">
+                    <li><a href="#" class="hover:text-white transition">Payments</a></li>
+                    <li><a href="#" class="hover:text-white transition">Terminal</a></li>
+                    <li><a href="#" class="hover:text-white transition">Issuing</a></li>
+                    <li><a href="#" class="hover:text-white transition">Connect</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-black mb-8 text-sm uppercase tracking-widest text-gray-300">Developers</h4>
+                <ul class="space-y-5 text-gray-500 font-semibold">
+                    <li><a href="#" class="hover:text-white transition">Documentation</a></li>
+                    <li><a href="#" class="hover:text-white transition">API Status</a></li>
+                    <li><a href="#" class="hover:text-white transition">Libraries</a></li>
+                    <li><a href="#" class="hover:text-white transition">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-8 mt-32 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-gray-600 font-medium">
+            <p>© 2026 DotPay. Secure payments for the digital world.</p>
+            <div class="flex gap-10">
+                <a href="#" class="hover:text-white transition">Privacy</a>
+                <a href="#" class="hover:text-white transition">Terms</a>
+                <a href="#" class="hover:text-white transition">Security</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
