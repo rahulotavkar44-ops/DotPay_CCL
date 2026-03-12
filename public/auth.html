@@ -75,7 +75,8 @@
             const endpoint = isLogin ? '/api/login' : '/api/signup';
 
             try {
-                const res = await fetch('http://localhost:3000' + endpoint, {
+                // use a relative path so the request goes to the current host (works on Vercel)
+            const res = await fetch(endpoint, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(payload)
